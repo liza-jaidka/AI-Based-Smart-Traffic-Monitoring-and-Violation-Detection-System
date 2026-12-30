@@ -1,0 +1,8 @@
+opencv-python
+ultralytics
+easyocr
+pandas
+streamlit
+streamlit-autorefresh
+requests
+numpy
